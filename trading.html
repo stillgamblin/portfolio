@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>trading with me</title>
+  </head>
+  <body>
+    <!-- navigation -->
+    <header class="header">
+      <nav class="nav">
+        <div class="container">
+          <div class="nav-pill">
+            <!-- logo -->
+            <a href="#" class="nav-logo">ems.</a>
+
+            <!-- menu -->
+            <div class="nav-menu">
+              <!-- <span class="nav-menu-line"></span>
+              <span class="nav-menu-line"></span> -->
+              <span class="nav-menu-text"
+                ><ion-icon class="menu-icon" name="grid-outline"></ion-icon
+              ></span>
+            </div>
+
+            <!-- right side -->
+            <div class="nav-right">
+              <button class="nav-theme-btn">◐</button>
+              <a href="#contact" class="nav-cta">Contact →</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="section-trading-hero">
+        <div class="container">
+          <div class="trading-eyebrow">
+            <span class="breadcrumb">
+              <a href="index.html" class="breadcrumb-link">Home</a>
+              <span class="breadcrumb-sep">/</span>
+              Trading
+            </span>
+          </div>
+
+          <h1 class="trading-title">Trading Tools</h1>
+          <p class="trading-sub">
+            How I think about markets, and the tools I built to trade them.
+            Range bias, multi-timeframe, crypto.
+          </p>
+
+          <!-- RANGE SCOPE PREVIEW -->
+          <div class="range-preview">
+            <div class="range-card">
+              <div class="range-pair">BTC/USDT</div>
+              <div class="range-bar">
+                <div class="range-fill" style="width: 62%"></div>
+              </div>
+              <div class="range-status range-status--mid">Ranging</div>
+            </div>
+
+            <div class="range-card">
+              <div class="range-pair">ETH/USDT</div>
+              <div class="range-bar">
+                <div class="range-fill" style="width: 38%"></div>
+              </div>
+              <div class="range-status">Mid</div>
+            </div>
+
+            <div class="range-card">
+              <div class="range-pair">SOL/USDT</div>
+              <div class="range-bar">
+                <div class="range-fill" style="width: 82%"></div>
+              </div>
+              <div class="range-status range-status--high">Near High</div>
+            </div>
+
+            <div class="range-card">
+              <div class="range-pair">BNB/USDT</div>
+              <div class="range-bar">
+                <div class="range-fill" style="width: 45%"></div>
+              </div>
+              <div class="range-status">Mid</div>
+            </div>
+
+            <div class="range-card">
+              <div class="range-pair">XRP/USDT</div>
+              <div class="range-bar">
+                <div class="range-fill" style="width: 28%"></div>
+              </div>
+              <div class="range-status range-status--low">Near Low</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOOLS BUILT -->
+      <section class="section-tools">
+        <div class="container">
+          <div class="services-header">
+            <h2 class="section-title">Tools Built</h2>
+            <span class="section-count">03 tools</span>
+          </div>
+
+          <div class="tools-list">
+            <div class="tool-row">
+              <div class="tool-info">
+                <span class="tag tag--accent">Live</span>
+                <h3 class="tool-name">Range Scope</h3>
+                <p class="tool-desc">
+                  Live crypto range tracker across 9 timeframes for 5 major
+                  pairs. Built with vanilla JS and Binance API.
+                </p>
+              </div>
+              <a href="#" class="btn-ghost">View Project →</a>
+            </div>
+
+            <div class="tool-row">
+              <div class="tool-info">
+                <span class="tag">Coming Soon</span>
+                <h3 class="tool-name">Range Alert API</h3>
+                <p class="tool-desc">
+                  Webhook based alert system that fires when a pair hits range
+                  extremes across multiple timeframes.
+                </p>
+              </div>
+              <a href="#" class="btn-ghost btn-ghost--disabled"
+                >In Progress →</a
+              >
+            </div>
+
+            <div class="tool-row tool-row--ghost">
+              <div class="tool-info">
+                <span class="tag">Planned</span>
+                <h3 class="tool-name">Range Trading Bot</h3>
+                <p class="tool-desc">
+                  Automated bot that executes trades based on range bias
+                  signals. Python + Binance API.
+                </p>
+              </div>
+              <a href="#" class="btn-ghost btn-ghost--disabled">Planned →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <!-- left — logo & copy -->
+          <div class="footer-left">
+            <a href="#" class="footer-logo">Ems.</a>
+            <p class="footer-copy">© 2026 · All rights reserved</p>
+          </div>
+
+          <!-- CENTER — LINKS -->
+          <nav class="footer-links">
+            <a href="#" class="footer-link">Trading</a>
+            <a href="#" class="footer-link">Blog</a>
+            <a href="#" class="footer-link">GitHub</a>
+          </nav>
+
+          <!-- RIGHT — SOCIALS -->
+          <div class="footer-socials">
+            <a href="#" class="social-btn">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="#" class="social-btn">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+            <a href="#" class="social-btn">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

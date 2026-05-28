@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule=""
+      src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>ems's portfolio</title>
+  </head>
+
+  <body>
+    <!-- navigation -->
+    <header class="header">
+      <nav class="nav">
+        <div class="container">
+          <div class="nav-pill">
+            <!-- logo -->
+            <a href="#" class="nav-logo">ems.</a>
+
+            <!-- menu -->
+            <div class="nav-menu">
+              <!-- <span class="nav-menu-line"></span>
+              <span class="nav-menu-line"></span> -->
+              <span class="nav-menu-text"
+                ><ion-icon class="menu-icon" name="grid-outline"></ion-icon
+              ></span>
+            </div>
+
+            <!-- right side -->
+            <div class="nav-right">
+              <button class="nav-theme-btn">◐</button>
+              <a href="#contact" class="nav-cta">Contact →</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- hero section -->
+      <section class="section-hero">
+        <div class="container">
+          <div class="hero-content">
+            <p class="hero-eyebrow">Web Developer · Crypto Trader</p>
+
+            <!-- heading -->
+            <h1 class="hero-heading">
+              I build for<br />
+              the web <em>&</em><br />
+              for traders.
+            </h1>
+
+            <!-- subtext -->
+            <p class="hero-sub">
+              Short punchy line about what you do and who you build for. One or
+              two sentences max.
+            </p>
+
+            <!-- cta -->
+            <div class="hero-ctas">
+              <a href="#projects" class="btn-primary">View Work</a>
+              <a href="#" class="btn-ghost">Range Scope ↗</a>
+            </div>
+          </div>
+
+          <!-- scroll  -->
+          <div class="hero-scroll">Scroll</div>
+        </div>
+      </section>
+
+      <!-- services section -->
+      <section class="section-services">
+        <div class="container">
+          <div class="services-header">
+            <h2 class="section-title">What I Do</h2>
+            <span class="section-count">03 services</span>
+          </div>
+
+          <div class="services-grid">
+            <!-- card 1 -->
+            <div class="service-card">
+              <div class="service-icon">
+                <ion-icon name="laptop-outline" class="service-icon"></ion-icon>
+              </div>
+              <h3 class="service-name">Web Development</h3>
+              <p class="service-desc">
+                Frontend builds, landing pages, dashboards, and small full-stack
+                tools.
+              </p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="service-card service-card--featured">
+              <div class="service-icon">
+                <ion-icon
+                  name="trending-up-outline"
+                  class="service-icon"
+                ></ion-icon>
+              </div>
+              <h3 class="service-name">Trading Tools</h3>
+              <p class="service-desc">
+                Range detectors, signal dashboards, alert systems and bots.
+              </p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="service-card">
+              <div class="service-icon">
+                <ion-icon
+                  name="git-network-outline"
+                  class="service-icon"
+                ></ion-icon>
+              </div>
+              <h3 class="service-name">API & Data</h3>
+              <p class="service-desc">
+                Exchange integrations, WebSocket streams and data visualization.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- projects section -->
+      <section class="section-projects">
+        <div class="container">
+          <div class="projects-header">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-filter">
+              <button class="filter-chip filter-chip--active">All</button>
+              <button class="filter-chip">Web</button>
+              <button class="filter-chip">Trading</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- card 1 -->
+            <div class="project-card project-card--featured">
+              <div class="project-thumb project-thumb--featured">
+                Range Scope — Live Preview
+              </div>
+              <div class="project-info">
+                <div class="project-tags">
+                  <span class="tag tag--accent">Featured</span>
+                  <span class="tag">JS</span>
+                  <span class="tag">Binance API</span>
+                </div>
+                <h3 class="project-name">Range Scope</h3>
+                <p class="project-desc">
+                  Live crypto range tracker across 9 timeframes for 5 major
+                  pairs.
+                </p>
+                <a href="#" class="project-link">View Project →</a>
+              </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="project-card">
+              <div class="project-thumb">Project Thumbnail</div>
+              <div class="project-info">
+                <div class="project-tags">
+                  <span class="tag">Web</span>
+                </div>
+                <h3 class="project-name">Project Name</h3>
+                <p class="project-desc">
+                  Short one-liner about what this project does.
+                </p>
+                <a href="#" class="project-link">View Project →</a>
+              </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="project-card">
+              <div class="project-thumb">Project Thumbnail</div>
+              <div class="project-info">
+                <div class="project-tags">
+                  <span class="tag">Node.js</span>
+                </div>
+                <h3 class="project-name">Project Name</h3>
+                <p class="project-desc">
+                  Short one-liner about what this project does.
+                </p>
+                <a href="#" class="project-link">View Project →</a>
+              </div>
+            </div>
+
+            <!-- CARD 4 — COMING SOON -->
+            <div class="project-card project-card--ghost">
+              <div class="project-thumb">Coming Soon</div>
+              <div class="project-info">
+                <h3 class="project-name">Next Build</h3>
+                <p class="project-desc">
+                  Placeholder for next project in progress.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <!-- left — logo & copy -->
+          <div class="footer-left">
+            <a href="#" class="footer-logo">Ems.</a>
+            <p class="footer-copy">© 2026 · All rights reserved</p>
+          </div>
+
+          <!-- CENTER — LINKS -->
+          <nav class="footer-links">
+            <a href="#" class="footer-link">Trading</a>
+            <a href="#" class="footer-link">Blog</a>
+            <a href="#" class="footer-link">GitHub</a>
+          </nav>
+
+          <!-- RIGHT — SOCIALS -->
+          <div class="footer-socials">
+            <a href="#" class="social-btn">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="#" class="social-btn">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+            <a href="#" class="social-btn">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
